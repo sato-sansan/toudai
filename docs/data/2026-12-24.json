@@ -1,0 +1,428 @@
+{
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T10:11:51.814831+09:00",
+  "audioUrl": "audio/2026-12-24.mp3",
+  "audioScript": "12月24日、木曜日。灯台です。今日の4テーマ、気仙沼、分子栄養、ハンドパン、AIのハイライトをお届けします。\n\n■ 気仙沼。気仙沼市公式。気仙沼市は、令和8年度の市政懇談会における面瀬地区と条南地区の質問、意見および市の回答内容を公式ホームページに公開しました。気仙沼市公式。気仙沼市は、本吉総合支所だよりの令和9年1月1日号を公式ホームページに掲載したことを発表しました。気仙沼市公式。本文の抜粋が記載されていないため、要約を作成することができません。情報をご提供いただければ指定の形式で要約を出力いたします。\n\n■ 分子栄養。Proceedings of the National Academy of Sciences of the United States of Americaによると、炎症性および感染性疾患の季節性と血中ビタミンDの変動との関連を調査するため、南アフリカの健康な成人を対象に季節別および冬季の高用量ビタミンD投与後の末梢血単核細胞メチロームの縦断的調査が実施されたと報告されている。と報告されています。厚労省。厚生労働省は、輸入食品の安全性確保に関するリスクコミュニケーションとして意見交換会を開催すると発表した。輸入食品の現状や安全対策について説明し、消費者や関係者と意見を交わす予定である。厚労省。厚生科学審議会の地域保健健康増進栄養部会が開催され、地域保健や健康増進、栄養に関する施策について議論が行われました。\n\n■ ハンドパン。山陽新聞。お笑いコンビ、ガンバレルーヤのよしこが自宅での意外なきのこ飼育について明かし、相方のまひるはハンドパンに熱中している様子を語った。Yahoo!ニュース。さいたま市岩槻区の商店街周辺で、100を超えるキャンドルを使ったイベントが開催されます。ひな壇やタワーなどの人形のまちらしい演出に加え、ハンドパン演奏や書道パフォーマンスも行われます。地域ニュースサイト号外NET。茅ヶ崎市中海岸のMIRUS CAFEにて、12月13日に味噌作りとハンドパン演奏会のイベントが開催される予定です。\n\n■ AI。OpenAI。OpenAIが、アーティストがAIを活用して完全に編集可能なアニメーションを作成、調整できる技術のプレビューを発表しました。OpenAI。OpenAIは金融機関向けの新ChatGPTを発表した。GPT-6.3 Astraを搭載し、金融推論能力や検索機能、企業スクリーニングツール、金融データの拡充が図られている。OpenAI。OpenAIは、AIモデルの学習開始や中断の判断基準として安全性検証（セーフティケース）を活用している。アライメント、封じ込め、監視の評価方法について説明している。\n\n\n詳しくはアプリの記事カードからどうぞ。今日も良い一日を。",
+  "keywords": [
+    {
+      "keyword": "気仙沼",
+      "articles": [
+        {
+          "title": "令和8年度市政懇談会について（面瀬地区と条南地区の「質問・意見および回答」をアップしました）",
+          "source": "気仙沼市公式",
+          "publishedAt": "2026-12-23T15:00:00+09:00",
+          "summary": "気仙沼市は、令和8年度の市政懇談会における面瀬地区と条南地区の質問・意見および市の回答内容を公式ホームページに公開しました。",
+          "url": "https://www.kesennuma.miyagi.jp/sec/s002/020/010/040/057/20260928194404.html",
+          "jumpUrl": "https://www.kesennuma.miyagi.jp/sec/s002/020/010/040/057/20260928194404.html#:~:text=%E9%9D%A2%E7%80%AC%E5%9C%B0%E5%8C%BA%E3%81%A8%E6%9D%A1%E5%8D%97%E5%9C%B0%E5%8C%BA%E3%81%AE%E3%80%8C%E8%B3%AA%E5%95%8F%E3%83%BB%E6%84%8F%E8%A6%8B%E3%81%8A%E3%82%88%E3%81%B3%E5%9B%9E%E7%AD%94%E3%80%8D%E3%82%92%E3%82%A2%E3%83%83%E3%83%97%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F",
+          "badge": "市公式",
+          "primary": true
+        },
+        {
+          "title": "本吉総合支所だより（令和9年1月1日号を掲載しました）",
+          "source": "気仙沼市公式",
+          "publishedAt": "2026-12-23T13:00:00+09:00",
+          "summary": "気仙沼市は、本吉総合支所だよりの令和9年1月1日号を公式ホームページに掲載したことを発表しました。",
+          "url": "https://www.kesennuma.miyagi.jp/sec/s128/010/010/010/010/1257733694660.html",
+          "jumpUrl": "https://www.kesennuma.miyagi.jp/sec/s128/010/010/010/010/1257733694660.html#:~:text=%E6%9C%AC%E5%90%89%E7%B7%8F%E5%90%88%E6%94%AF%E6%89%80%E3%81%A0%E3%82%88%E3%82%8A%EF%BC%88%E4%BB%A4%E5%92%8C9%E5%B9%B41%E6%9C%881%E6%97%A5%E5%8F%B7%E3%82%92%E6%8E%B2%E8%BC%89%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F",
+          "badge": "市公式",
+          "primary": true
+        },
+        {
+          "title": "マイナポータルの緊急メンテナンスについて",
+          "source": "気仙沼市公式",
+          "publishedAt": "2026-12-23T09:46:00+09:00",
+          "summary": "本文の抜粋が記載されていないため、要約を作成することができません。情報をご提供いただければ指定の形式で要約を出力いたします。",
+          "url": "https://www.kesennuma.miyagi.jp/sec/s024/maina-mente.html",
+          "jumpUrl": "https://www.kesennuma.miyagi.jp/sec/s024/maina-mente.html",
+          "badge": "市公式",
+          "primary": true
+        },
+        {
+          "title": "外国人就労制度に「市場業」追加で人手不足解消に期待",
+          "source": "株式会社 三陸新報社",
+          "publishedAt": "2026-12-24T09:07:43+09:00",
+          "summary": "外国人就労制度に「市場業」が追加され、深刻な人手不足の解消に対する期待が寄せられています。",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA3N3V0NHp1SFBodktiSjVFZEdVSTJuRlg5UE9FMG5XM2pXSm1MWXFnZGJ1UXVnTjJWRlRiS2RWXy1OenVwOUQ0M3dESVdaY09HUTA2M3Y2Qmo?oc=5",
+          "jumpUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA3N3V0NHp1SFBodktiSjVFZEdVSTJuRlg5UE9FMG5XM2pXSm1MWXFnZGJ1UXVnTjJWRlRiS2RWXy1OenVwOUQ0M3dESVdaY09HUTA2M3Y2Qmo?oc=5#:~:text=%E5%A4%96%E5%9B%BD%E4%BA%BA%E5%B0%B1%E5%8A%B4%E5%88%B6%E5%BA%A6%E3%81%AB%E3%80%8C%E5%B8%82%E5%A0%B4%E6%A5%AD%E3%80%8D%E8%BF%BD%E5%8A%A0%E3%81%A7%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3%E8%A7%A3%E6%B6%88%E3%81%AB%E6%9C%9F%E5%BE%85",
+          "badge": "",
+          "primary": false
+        },
+        {
+          "title": "在宅療養を考え合う",
+          "source": "株式会社 三陸新報社",
+          "publishedAt": "2026-12-24T09:02:51+09:00",
+          "summary": "地域における在宅療養について、住民や関係者が共に考える取り組みが行われています。",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE00eTlNX2dZcFhxd0I2bThIU1c1RUxXZFRwVllydEktd19ZNUZzVmQxSV9sWUE4QlpjbXZUTTVkLXpsTDFaVUMzdU1LVnlBRTVPTzRhWFdpZEc?oc=5",
+          "jumpUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE00eTlNX2dZcFhxd0I2bThIU1c1RUxXZFRwVllydEktd19ZNUZzVmQxSV9sWUE4QlpjbXZUTTVkLXpsTDFaVUMzdU1LVnlBRTVPTzRhWFdpZEc?oc=5#:~:text=%E5%9C%A8%E5%AE%85%E7%99%82%E9%A4%8A%E3%82%92%E8%80%83%E3%81%88%E5%90%88%E3%81%86",
+          "badge": "",
+          "primary": false
+        },
+        {
+          "title": "クルーズ船誘致へ連携 一関・平泉・気仙沼３市町 推進協設立 受け入れ態勢整備、観光ＰＲ",
+          "source": "https://www.iwanichi.co.jp/",
+          "publishedAt": "2026-12-24T05:30:14+09:00",
+          "summary": "岩手県の一関市、平泉町、宮城県の気仙沼市の3市町が、クルーズ船の誘致を目指す推進協議会を設立しました。受入態勢の整備や観光PRなど、連携して誘致活動を進めていく方針です。",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhR2oycXUtYWpJaEZJQS12UHpKdndKdTNoRzM2WGxBUjRVRW1vVnNPN3hJZk85d09CWkpJaTBsQ0NhNlVYckFqalJWcnBhYV9pVDlBbnJjd1ltaHc?oc=5",
+          "jumpUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhR2oycXUtYWpJaEZJQS12UHpKdndKdTNoRzM2WGxBUjRVRW1vVnNPN3hJZk85d09CWkpJaTBsQ0NhNlVYckFqalJWcnBhYV9pVDlBbnJjd1ltaHc?oc=5#:~:text=%E3%82%AF%E3%83%AB%E3%83%BC%E3%82%BA%E8%88%B9%E8%AA%98%E8%87%B4%E3%81%B8%E9%80%A3%E6%90%BA%20%E4%B8%80%E9%96%A2%E3%83%BB%E5%B9%B3%E6%B3%89%E3%83%BB%E6%B0%97%E4%BB%99%E6%B2%BC%EF%BC%93%E5%B8%82%E7%94%BA%20%E6%8E%A8%E9%80%B2%E5%8D%94%E8%A8%AD%E7%AB%8B",
+          "badge": "",
+          "primary": false
+        },
+        {
+          "title": "【速報】公衆浴場法違反で送検の男性を起訴猶予 仙台地検気仙沼支部",
+          "source": "河北新報オンライン",
+          "publishedAt": "2026-12-23T15:50:00+09:00",
+          "summary": "仙台地検気仙沼支部は、公衆浴場法違反の疑いで送検されていた男性について、起訴猶予処分とした。",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZZEdWWUt6c3ZQRzNndzJ4MnN4bFVNVl8xeDRxOHFTQ1REVDM5UFBnTnNuc3FsZThTN09lel9CdF9sd3BPTVBpdFhDNV8zdVVVTVZwQ0lzckJyN1k?oc=5",
+          "jumpUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZZEdWWUt6c3ZQRzNndzJ4MnN4bFVNVl8xeDRxOHFTQ1REVDM5UFBnTnNuc3FsZThTN09lel9CdF9sd3BPTVBpdFhDNV8zdVVVTVZwQ0lzckJyN1k?oc=5#:~:text=%E5%85%AC%E8%A1%86%E6%B5%B4%E5%A0%B4%E6%B3%95%E9%81%95%E5%8F%8D%E3%81%A7%E9%80%81%E6%A4%9C%E3%81%AE%E7%94%B7%E6%80%A7%E3%82%92%E8%B5%B7%E8%A8%B4%E7%8C%B6%E4%BA%88%20%E4%BB%99%E5%8F%B0%E5%9C%B0%E6%A4%9C%E6%B0%97%E4%BB%99%E6%B2%BC%E6%94%AF%E9%83%A8",
+          "badge": "",
+          "primary": false
+        },
+        {
+          "title": "気仙沼の水産加工会社 外国人従業員にも注意呼びかけ",
+          "source": "NHKニュース",
+          "publishedAt": "2026-12-23T14:55:00+09:00",
+          "summary": "気仙沼の水産加工会社が、外国人従業員に対して注意を呼びかけている。",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ueTBnWEpYalU2Q0tHQ3RENmpnTk5LcTlVYmwxYmQ3R1pTRFJJZlRBN1FSOEhSTDNiTUJhbVA3SFQ4cXZXNVp2V1hQTGFSbERvLWtYSUYyY3huNUVZVmQw?oc=5",
+          "jumpUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ueTBnWEpYalU2Q0tHQ3RENmpnTk5LcTlVYmwxYmQ3R1pTRFJJZlRBN1FSOEhSTDNiTUJhbVA3SFQ4cXZXNVp2V1hQTGFSbERvLWtYSUYyY3huNUVZVmQw?oc=5#:~:text=%E6%B0%97%E4%BB%99%E6%B2%BC%E3%81%AE%E6%B0%B4%E7%94%A3%E5%8A%A0%E5%B7%A5%E4%BC%9A%E7%A4%BE%20%E5%A4%96%E5%9B%BD%E4%BA%BA%E5%BE%93%E6%A5%AD%E5%93%A1%E3%81%AB%E3%82%82%E6%B3%A8%E6%84%8F%E5%91%BC%E3%81%B3%E3%81%8B%E3%81%91",
+          "badge": "",
+          "primary": false
+        },
+        {
+          "title": "地方創生と新たな働き方を提案する「ハッピーセカンドキャリア」イベント開催",
+          "source": "仙台経済新聞",
+          "publishedAt": "2026-12-23T11:56:54+09:00",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE16ejB6TDRTdUJqQXZqMjV5d2FvbnNoSVFqRVBOTWFudXhubVk0WVUwbVlvVEYwQnY0NzZxeDViWE1wRC12aVBRUV9obVFycDVnUGVR?oc=5",
+          "jumpUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE16ejB6TDRTdUJqQXZqMjV5d2FvbnNoSVFqRVBOTWFudXhubVk0WVUwbVlvVEYwQnY0NzZxeDViWE1wRC12aVBRUV9obVFycDVnUGVR?oc=5",
+          "badge": "",
+          "primary": false
+        },
+        {
+          "title": "クルーズ船誘致へ気仙沼市と一関、平泉がタッグ",
+          "source": "株式会社 三陸新報社",
+          "publishedAt": "2026-12-23T09:04:40+09:00",
+          "summary": "宮城県気仙沼市と岩手県の一関市および平泉町が、クルーズ船の誘致に向けて連携して取り組むことになりました。",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QU3gxVy15U2ZKWHVEV3Bzek0ySXNmY2gzcmtPWDBuN3JwZWdlS1VOeWFyQUV2blB3NE1HdDE1c25EME5iOFVRdk1OdFJnM1J0b0xacUFUQks?oc=5",
+          "jumpUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QU3gxVy15U2ZKWHVEV3Bzek0ySXNmY2gzcmtPWDBuN3JwZWdlS1VOeWFyQUV2blB3NE1HdDE1c25EME5iOFVRdk1OdFJnM1J0b0xacUFUQks?oc=5#:~:text=%E3%82%AF%E3%83%AB%E3%83%BC%E3%82%BA%E8%88%B9%E8%AA%98%E8%87%B4%E3%81%B8%E6%B0%97%E4%BB%99%E6%B2%BC%E5%B8%82%E3%81%A8%E4%B8%80%E9%96%A2%E3%80%81%E5%B9%B3%E6%B3%89%E3%81%8C%E3%82%BF%E3%83%83%E3%82%B0",
+          "badge": "",
+          "primary": false
+        }
+      ]
+    },
+    {
+      "keyword": "分子栄養",
+      "articles": [
+        {
+          "title": "Seasonal and vitamin D",
+          "source": "Proceedings of the National Academy of Sciences of the United States of America",
+          "publishedAt": "2026-12-29T00:00:00+09:00",
+          "summary": "炎症性および感染性疾患の季節性と血中ビタミンDの変動との関連を調査するため、南アフリカの健康な成人を対象に季節別および冬季の高用量ビタミンD投与後の末梢血単核細胞メチロームの縦断的調査が実施されたと報告されている。",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43227057/",
+          "jumpUrl": "https://pubmed.ncbi.nlm.nih.gov/43227057/#:~:text=We%20longitudinally%20investigated%20peripheral%20blood%20mononuclear%20",
+          "badge": "PubMed",
+          "primary": true
+        },
+        {
+          "title": "食品に関するリスクコミュニケーション「輸入食品の安全性確保に関する意見交換会」を開催します",
+          "source": "厚労省",
+          "publishedAt": "2026-12-23T14:00:00+09:00",
+          "summary": "厚生労働省は、輸入食品の安全性確保に関するリスクコミュニケーションとして意見交換会を開催すると発表した。輸入食品の現状や安全対策について説明し、消費者や関係者と意見を交わす予定である。",
+          "url": "https://www.mhlw.go.jp/stf/houdou/1111212865_00045.html",
+          "jumpUrl": "https://www.mhlw.go.jp/stf/houdou/1111212865_00045.html#:~:text=%E9%A3%9F%E5%93%81%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%83%AA%E3%82%B9%E3%82%AF%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%80%8C%E8%BC%B8%E5%85%A5%E9%A3%9F%E5%93%81%E3%81%AE%E5%AE%89%E5%85%A8%E6%80%A7%E7%A2%BA%E4%BF%9D%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E6%84%8F%E8%A6%8B%E4%BA%A4%E6%8F%9B%E4%BC%9A%E3%80%8D%E3%82%92%E9%96%8B%E5%82%AC%E3%81%97%E3%81%BE%E3%81%99",
+          "badge": "厚労省",
+          "primary": true
+        },
+        {
+          "title": "第62回厚生科学審議会地域保健健康増進栄養部会",
+          "source": "厚労省",
+          "publishedAt": "2026-12-22T16:52:00+09:00",
+          "summary": "厚生科学審議会の地域保健健康増進栄養部会が開催され、地域保健や健康増進、栄養に関する施策について議論が行われました。",
+          "url": "https://www.mhlw.go.jp/stf/kenzo46_00007.html",
+          "jumpUrl": "https://www.mhlw.go.jp/stf/kenzo46_00007.html#:~:text=%E7%AC%AC62%E5%9B%9E%E5%8E%9A%E7%94%9F%E7%A7%91%E5%AD%A6%E5%AF%A9%E8%AD%B0%E4%BC%9A%E5%9C%B0%E5%9F%9F%E4%BF%9D%E5%81%A5%E5%81%A5%E5%BA%B7%E5%A2%97%E9%80%B2%E6%A0%84%E9%A4%8A%E9%83%A8%E4%BC%9A",
+          "badge": "厚労省",
+          "primary": true
+        },
+        {
+          "title": "Anti-Apoptotic Role of Ascorbic Acid Against Endoplasmic Reticulum Stress Induced Apoptosis by Gamma Irradiation or Potassium Dichromate in Kidney of Male Rats is Associated with HSF-1/HSP70 Signaling Pathway Modulation.",
+          "source": "Biological trace element research",
+          "publishedAt": "2026-12-22T00:00:00+09:00",
+          "summary": "ラットを用いた実験において、ガンマ線照射や重クロム酸カリウムによって引き起こされる腎臓の小胞体ストレスやアポトーシスに対し、アスコルビン酸（ビタミンC）の投与が改善効果を示したと報告されている。この保護効果にはHSF-1/HSP70シグナル伝達経路の調節が関与している可能性が示唆されている。",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43228932/",
+          "jumpUrl": "https://pubmed.ncbi.nlm.nih.gov/43228932/#:~:text=PDC-treated%20or%20irradiated%20rats%20that%20received%20ascorbic%20acid%20s",
+          "badge": "PubMed",
+          "primary": true
+        },
+        {
+          "title": "Dietary Chitosan and Chitosan Nanoparticles Modulate Hepatic Metallothionein, Antioxidant Responses and Metal-Transporter Gene Expression Under Manganese Exposure in Nile Tilapia (Oreochromis niloticus).",
+          "source": "Biological trace element research",
+          "publishedAt": "2026-12-22T00:00:00+09:00",
+          "summary": "ナイルティラピアを用いた実験において、マンガン曝露が肝臓のメタロチオネインや抗酸化応答、金属トランスポーター遺伝子の発現に影響を及ぼし、キトサンやそのナノ粒子がこれらの調節に関与すると報告されている。",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43228923/",
+          "jumpUrl": "https://pubmed.ncbi.nlm.nih.gov/43228923/#:~:text=Dietary%20Chitosan%20and%20Chitosan%20Nanoparticles%20Modulate%20Hepatic",
+          "badge": "PubMed",
+          "primary": true
+        },
+        {
+          "title": "Altered glymphatic‑related diffusion in acute anorexia nervosa: an exploratory DTI‑ALPS study.",
+          "source": "Translational psychiatry",
+          "publishedAt": "2026-12-22T00:00:00+09:00",
+          "summary": "神経性やせ症の急性期患者を対象とした研究において、健常対照群と比較してグリンパ系関連の拡散に変化が生じている可能性が示されている。",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43228754/",
+          "jumpUrl": "https://pubmed.ncbi.nlm.nih.gov/43228754/#:~:text=Individuals%20with%20AN%20showed%20lower%20DTI-ALPS%20values%20compared%20wi",
+          "badge": "PubMed",
+          "primary": true
+        },
+        {
+          "title": "Protecting without policing: Family-centered nursing support for hyperphagia and food security in children with Prader-Willi syndrome-A scoping review.",
+          "source": "Journal of pediatric nursing",
+          "publishedAt": "2026-12-22T00:00:00+09:00",
+          "summary": "プラダー・ウィリー症候群の小児における過食や食料安全保障に関する家族中心の看護支援について、スコーピングレビューにより18件の研究が分析されたと報告されている。環境の整備や予測可能なルーティン、家族全体の適応などが支援において重要であると示されている。",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43227766/",
+          "jumpUrl": "https://pubmed.ncbi.nlm.nih.gov/43227766/#:~:text=Five%20descriptive%20content%20categories%20were%20identified%3A%20environ",
+          "badge": "PubMed",
+          "primary": true
+        },
+        {
+          "title": "REMEDI: a protocol for randomised evaluation of a Mediterranean dietary intervention compared to social support for anxiety and depression in Australian adults.",
+          "source": "The British journal of nutrition",
+          "publishedAt": "2026-12-22T00:00:00+09:00",
+          "summary": "オーストラリアの成人を対象に、地中海式食生活の改善が不安症状に与える影響を検証する12週間のランダム化比較試験のプロトコルについて報告されている。食事指導を受ける群と社会的支援を受ける対照群を比較し、不安および抑うつ症状の軽減効果を評価するとされている。",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43224981/",
+          "jumpUrl": "https://pubmed.ncbi.nlm.nih.gov/43224981/#:~:text=evaluating%20whether%20a%20Mediterranean-style%20dietary%20interventio",
+          "badge": "PubMed",
+          "primary": true
+        },
+        {
+          "title": "第14回厚生科学審議会食品衛生監視部会 議事録",
+          "source": "厚労省",
+          "publishedAt": "2026-12-21T14:00:00+09:00",
+          "summary": "本文の抜粋が含まれていないため、要約を作成することができません。具体的な本文をご提示いただければ、指定されたJSON形式で要約を出力いたします。",
+          "url": "https://www.mhlw.go.jp/stf/shingi/2024giji_00019.html",
+          "jumpUrl": "https://www.mhlw.go.jp/stf/shingi/2024giji_00019.html#:~:text=%E6%9C%AC%E6%96%87%E6%8A%9C%E7%B2%8B%E3%81%8C%E5%AD%98%E5%9C%A8%E3%81%97%E3%81%AA%E3%81%84%E3%81%9F%E3%82%81%E5%BC%95%E7%94%A8%E3%81%A7%E3%81%8D%E3%81%BE%E3%81%9B%E3%82%93%E3%80%82",
+          "badge": "厚労省",
+          "primary": true
+        },
+        {
+          "title": "Lower malnutrition risk with glucagon-like peptide-1 receptor agonists in Parkinson's disease.",
+          "source": "Parkinsonism & related disorders",
+          "publishedAt": "2026-12-21T00:00:00+09:00",
+          "summary": "Glucagon-like peptide-1 receptor agonists (GLP-1 RAs) suppress appetite and reduce body weight, raising concern about nu",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43227727/",
+          "jumpUrl": "https://pubmed.ncbi.nlm.nih.gov/43227727/#:~:text=Glucagon-like%20peptide-1%20receptor%20agonists%20%28GLP-1%20RAs%29%20suppre",
+          "badge": "PubMed",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "keyword": "ハンドパン",
+      "articles": [
+        {
+          "title": "ガンバレルーヤよしこ、驚きの“きのこ飼育”「新幹線に乗せて…」 まひるはハンドパンに熱中「10万円で買い取って」",
+          "source": "山陽新聞",
+          "publishedAt": "2026-12-20T13:06:49+09:00",
+          "summary": "お笑いコンビ・ガンバレルーヤのよしこが自宅での意外なきのこ飼育について明かし、相方のまひるはハンドパンに熱中している様子を語った。",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOT1h1Y1RhT2doNEpkNmJkRU5tVndPMWR5VHU5NWhFclBWVWRCWXNTVkd2S19LOTJhZlIwejlmT1lUT3FmVGZ3Mm5USUs3bXBlc2VfSXdkSzhrVHhNOU9yMENvSEVGSG8yc01KVXNYcG9SQlFRa3RJa25KRGphNXJKYmEwdmkyU0VPT0tRdjZPcDRYNl9ncUNOeWI3Vk8ydTR6U3NUTzJ5aVpYM2xnSXZHOGIxVkU3cUJ5eUhEV0dydmJScExQU00zclBUeERCNVRYNGE1NXcwellLSXViSEJTOUZSRXgydkpkUUJ2NmtIbDJQZVplTkd1SEw4LWgxSFk?oc=5",
+          "jumpUrl": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOT1h1Y1RhT2doNEpkNmJkRU5tVndPMWR5VHU5NWhFclBWVWRCWXNTVkd2S19LOTJhZlIwejlmT1lUT3FmVGZ3Mm5USUs3bXBlc2VfSXdkSzhrVHhNOU9yMENvSEVGSG8yc01KVXNYcG9SQlFRa3RJa25KRGphNXJKYmEwdmkyU0VPT0tRdjZPcDRYNl9ncUNOeWI3Vk8ydTR6U3NUTzJ5aVpYM2xnSXZHOGIxVkU3cUJ5eUhEV0dydmJScExQU00zclBUeERCNVRYNGE1NXcwellLSXViSEJTOUZSRXgydkpkUUJ2NmtIbDJQZVplTkd1SEw4LWgxSFk?oc=5#:~:text=%E3%82%AC%E3%83%B3%E3%83%90%E3%83%AC%E3%83%AB%E3%83%BC%E3%83%A4%E3%82%88%E3%81%97%E3%81%93%E3%80%81%E9%A9%9A%E3%81%8D%E3%81%AE%E2%80%9C%E3%81%8D%E3%81%AE%E3%81%93%E9%A3%BC%E8%82%B2%E2%80%9D%E3%80%8C%E6%96%B0%E5%B9%B9%E7%B7%9A%E3%81%AB%E4%B9%97%E3%81%9B%E3%81%A6",
+          "badge": "",
+          "primary": false
+        },
+        {
+          "title": "色とりどり…100を超えるキャンドル、夜の商店街を彩る さいたま・岩槻区でキャンドルナイト “人形のまち”らしい、ひな壇やタワー登場 ハンドパン演奏や書道パフォーマンスも あす18日、駅周辺で開催 (埼玉新聞)",
+          "source": "Yahoo!ニュース",
+          "publishedAt": "2026-12-17T12:07:36+09:00",
+          "summary": "さいたま市岩槻区の商店街周辺で、100を超えるキャンドルを使ったイベントが開催されます。ひな壇やタワーなどの人形のまちらしい演出に加え、ハンドパン演奏や書道パフォーマンスも行われます。",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSm1PR09jaXBnUERWRW81VC0zU2Z0UnN6aEpLSDY5ZzFuSmlEZWlIdTctamNIYUxnWFRKVU5TSVJVTU1iNHJ4dElBeV85OHlycGVDNG5oTHYyNFJuTXBESU1BQTJES05fd201UGppWUxHU0E2eC1XZ2NRbmNLZVc2RmY3dDQ1RFduSFdVSkJ3?oc=5",
+          "jumpUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSm1PR09jaXBnUERWRW81VC0zU2Z0UnN6aEpLSDY5ZzFuSmlEZWlIdTctamNIYUxnWFRKVU5TSVJVTU1iNHJ4dElBeV85OHlycGVDNG5oTHYyNFJuTXBESU1BQTJES05fd201UGppWUxHU0E2eC1XZ2NRbmNLZVc2RmY3dDQ1RFduSFdVSkJ3?oc=5#:~:text=%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E3%83%BB%E5%B2%A9%E6%A7%BB%E5%8C%BA%E3%81%A7%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%89%E3%83%AB%E3%83%8A%E3%82%A4%E3%83%88%20%E2%80%9C%E4%BA%BA%E5%BD%A2%E3%81%AE%E3%81%BE%E3%81%A1%E2%80%9D%E3%82%89%E3%81%97%E3%81%84%E3%80%81%E3%81%B2%E3%81%AA%E5%A3%87%E3%82%84%E3%82%BF%E3%83%AF%E3%83%BC%E7%99%BB%E5%A0%B4",
+          "badge": "",
+          "primary": false
+        },
+        {
+          "title": "【茅ヶ崎市】12月13日(日)、中海岸のMIRUS CAFEでお味噌作りとハンドパン演奏会が開催されます。",
+          "source": "地域ニュースサイト号外NET",
+          "publishedAt": "2026-11-29T17:00:00+09:00",
+          "summary": "茅ヶ崎市中海岸のMIRUS CAFEにて、12月13日に味噌作りとハンドパン演奏会のイベントが開催される予定です。",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mZFVtRlZadmFNdGFpVEl0TDk4QzdzVGI4RlVaaFFOOWwyWlpyRGgxMzcxdjU3WW9oWVVoNU1obHFpSlVJMWZBWnZEdUJCeThHQkxCaG05a0ItS2NjMHlRN1p3MXpobk5XcTVsOS1TVFVJeDJYakVwRWFVM09udUE?oc=5",
+          "jumpUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mZFVtRlZadmFNdGFpVEl0TDk4QzdzVGI4RlVaaFFOOWwyWlpyRGgxMzcxdjU3WW9oWVVoNU1obHFpSlVJMWZBWnZEdUJCeThHQkxCaG05a0ItS2NjMHlRN1p3MXpobk5XcTVsOS1TVFVJeDJYakVwRWFVM09udUE?oc=5#:~:text=12%E6%9C%8813%E6%97%A5%28%E6%97%A5%29%E3%80%81%E4%B8%AD%E6%B5%B7%E5%B2%B8%E3%81%AEMIRUS%20CAFE%E3%81%A7%E3%81%8A%E5%91%B3%E5%99%8C%E4%BD%9C%E3%82%8A%E3%81%A8%E3%83%8F%E3%83%B3%E3%83%89%E3%83%91%E3%83%B3%E6%BC%94%E5%A5%8F%E4%BC%9A%E3%81%8C%E9%96%8B%E5%82%AC%E3%81%95%E3%82%8C%E3%81%BE%E3%81%99%E3%80%82",
+          "badge": "",
+          "primary": false
+        },
+        {
+          "title": "クリスタル工房 ハンドパン Pygmy 21音 チューニングチェック handpan 440Hz ゴールド 癒しの音 Pm2100",
+          "source": "YouTube",
+          "publishedAt": "2026-10-23T16:00:00+09:00",
+          "summary": "クリスタル工房による21音のハンドパン「Pygmy」のチューニングチェック動画です。440Hzのゴールドカラーモデルで演奏されています。",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5lZ1NVUGJvaDM2WDVrd3RRNWpLeUxFLVZvUXN1MXM0ZXh3MGNCSlhDbW55bVpRUEJYYU1Pdm5TOTM3elktSEFRZ0dLb1JNbGhnRUtxNExObEV0MmFK?oc=5",
+          "jumpUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5lZ1NVUGJvaDM2WDVrd3RRNWpLeUxFLVZvUXN1MXM0ZXh3MGNCSlhDbW55bVpRUEJYYU1Pdm5TOTM3elktSEFRZ0dLb1JNbGhnRUtxNExObEV0MmFK?oc=5#:~:text=%E3%82%AF%E3%83%AA%E3%82%B9%E3%82%BF%E3%83%AB%E5%B7%A5%E6%88%BF%20%E3%83%8F%E3%83%B3%E3%83%89%E3%83%91%E3%83%B3%20Pygmy%2021%E9%9F%B3%20%E3%83%81%E3%83%A5%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%20handpan%20440Hz%20%E3%82%B4%E3%83%BC%E3%83%AB%E3%83%89%20%E7%99%92%E3%81%97%E3%81%AE%E9%9F%B3%20P",
+          "badge": "",
+          "primary": false
+        },
+        {
+          "title": "児童がスイス発祥の打楽器「ハンドパン」体験 村山市の小学校",
+          "source": "YTS山形テレビ",
+          "publishedAt": "2026-10-09T16:00:00+09:00",
+          "summary": "村山市の小学校で、児童がスイス発祥の打楽器「ハンドパン」を体験する授業が行われました。",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uRzlOcEV0eU90RDFMclZ5NEcycUpuNHpXbmgtNGZqdkE3SUZqZVlfSVFfc0lGUVkyNXlVNHFtQloxZktBa3R1YnpXWnhHcGxx?oc=5",
+          "jumpUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uRzlOcEV0eU90RDFMclZ5NEcycUpuNHpXbmgtNGZqdkE3SUZqZVlfSVFfc0lGUVkyNXlVNHFtQloxZktBa3R1YnpXWnhHcGxx?oc=5#:~:text=%E5%85%90%E7%AB%A5%E3%81%8C%E3%82%B9%E3%82%A4%E3%82%B9%E7%99%BA%E7%A5%A5%E3%81%AE%E6%89%93%E6%A5%BD%E5%99%A8%E3%80%8C%E3%83%8F%E3%83%B3%E3%83%89%E3%83%91%E3%83%B3%E3%80%8D%E4%BD%93%E9%A8%93%20%E6%9D%91%E5%B1%B1%E5%B8%82%E3%81%AE%E5%B0%8F%E5%AD%A6%E6%A0%A1",
+          "badge": "",
+          "primary": false
+        },
+        {
+          "title": "星空の天体観測やハンドパン！『ビュー福島潟』で『ガタベリング2026 in 福島潟』開催！10月11日。",
+          "source": "にいがた速報",
+          "publishedAt": "2026-10-09T16:00:00+09:00",
+          "summary": "新潟市のビュー福島潟にて、星空の天体観測やハンドパン演奏などを楽しむイベント「ガタベリング2026 in 福島潟」が10月11日に開催される予定です。",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5oZlBBa1JrekU4dkR0cHB3a2ZoR0tSYzVHNGhOUFJWODhUUGZOZHktaThFYy0zOWZucm5PXzAycnNkRjkzS2RrWGVZMVBObjRZUnc?oc=5",
+          "jumpUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5oZlBBa1JrekU4dkR0cHB3a2ZoR0tSYzVHNGhOUFJWODhUUGZOZHktaThFYy0zOWZucm5PXzAycnNkRjkzS2RrWGVZMVBObjRZUnc?oc=5#:~:text=%E6%98%9F%E7%A9%BA%E3%81%AE%E5%A4%A9%E4%BD%93%E8%A6%B3%E6%B8%AC%E3%82%84%E3%83%8F%E3%83%B3%E3%83%89%E3%83%91%E3%83%B3%EF%BC%81%E3%80%8E%E3%83%93%E3%83%A5%E3%83%BC%E7%A6%8F%E5%B3%B6%E6%BD%9F%E3%80%8F%E3%81%A7%E3%80%8E%E3%82%AC%E3%82%BF%E3%83%99%E3%83%AA%E3%83%B3%E3%82%B02026%20in%20%E7%A6%8F%E5%B3%B6%E6%BD%9F%E3%80%8F%E9%96%8B%E5%82%AC%EF%BC%8110%E6%9C%8811%E6%97%A5%E3%80%82",
+          "badge": "",
+          "primary": false
+        },
+        {
+          "title": "燕市初のシティプロモーション地域おこし協力隊に東京の23歳デザイナー ハンドパンに魅了される",
+          "source": "ケンオー・ドットコム",
+          "publishedAt": "2026-10-08T16:00:00+09:00",
+          "summary": "新潟県燕市は、初のシティプロモーション地域おこし協力隊として、東京都出身の23歳のデザイナーを採用しました。同氏はハンドパンに魅了されたことをきっかけに移住を決意し、活動を行います。",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5yMUEyZmtNcVZvUW9YaEpUN2w4R3FWMTJFRG82UHpDOUZGSl9ZNzNYZnByYWlxQmctZkQ5YVJvbkoyZWotQmdsNQ?oc=5",
+          "jumpUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5yMUEyZmtNcVZvUW9YaEpUN2w4R3FWMTJFRG82UHpDOUZGSl9ZNzNYZnByYWlxQmctZkQ5YVJvbkoyZWotQmdsNQ?oc=5#:~:text=%E7%87%95%E5%B8%82%E5%88%9D%E3%81%AE%E3%82%B7%E3%83%86%E3%82%A3%E3%83%97%E3%83%AD%E3%83%A2%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E5%9C%B0%E5%9F%9F%E3%81%8A%E3%81%93%E3%81%97%E5%8D%94%E5%8A%9B%E9%9A%8A%E3%81%AB%E6%9D%B1%E4%BA%AC%E3%81%AE23%E6%AD%B3%E3%83%87%E3%82%B6%E3%82%A4%E3%83%8A%E3%83%BC%20%E3%83%8F%E3%83%B3%E3%83%89%E3%83%91%E3%83%B3%E3%81%AB%E9%AD%85%E4%BA%86%E3%81%95%E3%82%8C%E3%82%8B",
+          "badge": "",
+          "primary": false
+        },
+        {
+          "title": "画像・写真 | ファーストサマーウイカ、ハンドパンを始める「不思議な音色で癒やされます」 きっかけはSNS 11枚目",
+          "source": "オリコンニュース",
+          "publishedAt": "2026-10-02T16:00:00+09:00",
+          "summary": "タレントのファーストサマーウイカがSNSをきっかけにハンドパンを始めたことを明かし、不思議な音色に癒やされていると語った。",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpQ3FVNE9objJUNVhKYkZPUllwOXZsa0t0czVmb0c0UDc2QmhYaFF5OVdPTENJTU92WlhQdmpGQi1iMno5STlCenM5ZWlReUpiUzY3c3l3UVJBVGs?oc=5",
+          "jumpUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpQ3FVNE9objJUNVhKYkZPUllwOXZsa0t0czVmb0c0UDc2QmhYaFF5OVdPTENJTU92WlhQdmpGQi1iMno5STlCenM5ZWlReUpiUzY3c3l3UVJBVGs?oc=5#:~:text=%E3%83%95%E3%82%A1%E3%83%BC%E3%82%B9%E3%83%88%E3%82%B5%E3%83%9E%E3%83%BC%E3%82%A6%E3%82%A4%E3%82%AB%E3%80%81%E3%83%8F%E3%83%B3%E3%83%89%E3%83%91%E3%83%B3%E3%82%92%E5%A7%8B%E3%82%81%E3%82%8B%E3%80%8C%E4%B8%8D%E6%80%9D%E8%AD%B0%E3%81%AA%E9%9F%B3%E8%89%B2%E3%81%A7%E7%99%92%E3%82%84%E3%81%95%E3%82%8C%E3%81%BE%E3%81%99",
+          "badge": "",
+          "primary": false
+        },
+        {
+          "title": "ファーストサマーウイカ、ハンドパンを始める「不思議な音色で癒やされます」 きっかけはSNS",
+          "source": "山陽新聞",
+          "publishedAt": "2026-10-02T16:00:00+09:00",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTYk5TSkZmcHVvcXJHQjh5a2tNRHIzQzUycnlwclhONTVuOHlEMThHdEtyZ3lRYmdIYmZ2X2NLbEY4UTZTU25neDliZDNVRDBSSDBCd3YyZlhiQTU3TUhNSXowUEgxZEE?oc=5",
+          "jumpUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTYk5TSkZmcHVvcXJHQjh5a2tNRHIzQzUycnlwclhONTVuOHlEMThHdEtyZ3lRYmdIYmZ2X2NLbEY4UTZTU25neDliZDNVRDBSSDBCd3YyZlhiQTU3TUhNSXowUEgxZEE?oc=5",
+          "badge": "",
+          "primary": false
+        },
+        {
+          "title": "特別企画・展覧会「シルクロードの商人」× ハンドパン演奏",
+          "source": "アットエス",
+          "publishedAt": "2026-09-28T16:00:00+09:00",
+          "summary": "特別企画・展覧会「シルクロードの商人」に関連し、ハンドパン演奏が行われる予定であることが報じられている。",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXeTVQZTJ5SldPSWlZd0FaZVByallsLS1ZNnJoTWZMbXlHZUgtMnRNN0tWaFFtRkxxNXYwYUpFb1VzYktmVG85TngzeWpaal9MVkgxRA?oc=5",
+          "jumpUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXeTVQZTJ5SldPSWlZd0FaZVByallsLS1ZNnJoTWZMbXlHZUgtMnRNN0tWaFFtRkxxNXYwYUpFb1VzYktmVG85TngzeWpaal9MVkgxRA?oc=5#:~:text=%E7%89%B9%E5%88%A5%E4%BC%81%E7%94%BB%E3%83%BB%E5%B1%95%E8%A6%A7%E4%BC%9A%E3%80%8C%E3%82%B7%E3%83%AB%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%89%E3%81%AE%E5%95%86%E4%BA%BA%E3%80%8D%C3%97%20%E3%83%8F%E3%83%B3%E3%83%89%E3%83%91%E3%83%B3%E6%BC%94%E5%A5%8F",
+          "badge": "",
+          "primary": false
+        }
+      ]
+    },
+    {
+      "keyword": "AI",
+      "articles": [
+        {
+          "title": "Animating worlds",
+          "source": "OpenAI",
+          "publishedAt": "2026-12-23T09:00:00+09:00",
+          "summary": "OpenAIが、アーティストがAIを活用して完全に編集可能なアニメーションを作成・調整できる技術のプレビューを発表しました。",
+          "url": "https://openai.com/index/animating-worlds",
+          "jumpUrl": "https://openai.com/index/animating-worlds#:~:text=A%20deeper%20preview%20of%20how%20artists%20can%20use%20AI%20to%20create%20and%20ref",
+          "badge": "OpenAI",
+          "primary": true
+        },
+        {
+          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "source": "OpenAI",
+          "publishedAt": "2026-12-23T04:00:00+09:00",
+          "summary": "OpenAIは金融機関向けの新ChatGPTを発表した。GPT-6.3 Astraを搭載し、金融推論能力や検索機能、企業スクリーニングツール、金融データの拡充が図られている。",
+          "url": "https://openai.com/index/chatgpt-financial-services-updates",
+          "jumpUrl": "https://openai.com/index/chatgpt-financial-services-updates#:~:text=Explore%20the%20new%20ChatGPT%20for%20Financial%20Services%20with%20GPT-6.3%20",
+          "badge": "OpenAI",
+          "primary": true
+        },
+        {
+          "title": "An update on OpenAI’s approach to safety cases",
+          "source": "OpenAI",
+          "publishedAt": "2026-12-22T21:00:00+09:00",
+          "summary": "OpenAIは、AIモデルの学習開始や中断の判断基準として安全性検証（セーフティケース）を活用している。アライメント、封じ込め、監視の評価方法について説明している。",
+          "url": "https://openai.com/index/openai-safety-cases-update",
+          "jumpUrl": "https://openai.com/index/openai-safety-cases-update#:~:text=OpenAI%20uses%20safety%20cases%20to%20decide%20when%20to%20start%20or%20pause%20a%20",
+          "badge": "OpenAI",
+          "primary": true
+        },
+        {
+          "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "source": "Hugging Face",
+          "publishedAt": "2026-12-22T03:12:39+09:00",
+          "summary": "本文の記載がないため要約できません。",
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "jumpUrl": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "badge": "Hugging Face",
+          "primary": true
+        },
+        {
+          "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "source": "Hugging Face",
+          "publishedAt": "2026-12-22T02:08:49+09:00",
+          "summary": "Hugging FaceがIsaac SimとJetson Orin Nanoを用いたマイクロダックのエージェント制御技術に関する記事を公開しました。",
+          "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+          "jumpUrl": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck#:~:text=From%20Prompt%20to%20Action%3A%20Agentic%20Control%20of%20Microduck%20in%20Isaac",
+          "badge": "Hugging Face",
+          "primary": true
+        },
+        {
+          "title": "70 of our most helpful tips and prompts of 2026",
+          "source": "Google AI",
+          "publishedAt": "2026-12-22T01:00:00+09:00",
+          "summary": "Googleは、Geminiや検索のAIモードなど各種サービスで活用できる70の便利なAIヒントとプロンプトを発表した。",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+          "jumpUrl": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/#:~:text=Here%20are%2070%20of%20Google%27s%20most%20helpful%20AI%20tips%20and%20prompts%20fro",
+          "badge": "Google AI",
+          "primary": true
+        },
+        {
+          "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+          "source": "Google AI",
+          "publishedAt": "2026-12-19T01:00:00+09:00",
+          "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+          "jumpUrl": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/#:~:text=Look%20back%20on%20a%20year%20of%20progress%20at%20Google%20that%20transformed%20h",
+          "badge": "Google AI",
+          "primary": true
+        },
+        {
+          "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+          "source": "Hugging Face",
+          "publishedAt": "2026-12-18T09:00:00+09:00",
+          "summary": "本文の抜粋が含まれていないため、要約を作成することができません。対象のテキストをご提示ください。",
+          "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+          "jumpUrl": "https://huggingface.co/blog/qwen4-harness-adapters#:~:text=%E6%9C%AC%E6%96%87%E6%8A%9C%E7%B2%8B%E3%81%8C%E6%8F%90%E4%BE%9B%E3%81%95%E3%82%8C%E3%81%A6%E3%81%84%E3%81%AA%E3%81%84%E3%81%9F%E3%82%81%E5%BC%95%E7%94%A8%E3%81%A7%E3%81%8D%E3%81%BE%E3%81%9B%E3%82%93%E3%80%82",
+          "badge": "Hugging Face",
+          "primary": true
+        },
+        {
+          "title": "Introducing EmbeddingGemma for Biomedicine",
+          "source": "Google AI",
+          "publishedAt": "2026-12-18T02:00:00+09:00",
+          "summary": "Google AIは、テキスト、画像、単一細胞データを対象としたプライベートな検索や分類を構築可能な「EmbeddingGemma for biomedicine」を発表しました。",
+          "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+          "jumpUrl": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/#:~:text=Build%20private%2C%20multimodal%20search%20and%20classification%20across%20t",
+          "badge": "Google AI",
+          "primary": true
+        },
+        {
+          "title": "【体験レポート】紙帳票やPDFの仕分け・検索を自動化！生成AI搭載「WAN-RECORD Plus」を使ってみた",
+          "source": "AIsmiley",
+          "publishedAt": "2026-12-24T10:05:53+09:00",
+          "summary": "生成AIを搭載した「WAN-RECORD Plus」の体験レポートが公開された。紙帳票やPDFの仕分け・検索の自動化機能を紹介している。",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yUzZ4V1pHVmNvUDBzZTRia2ZhWmZqQVFvX0YzeHBHa21Kb3N5dVJHUHJfTmFTLU1kU2FjdkJkR21EdnQ3UTBWSFRGQXppTjZRRFpaUk1US0QtSmxPS2doNkc2Q0g?oc=5",
+          "jumpUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yUzZ4V1pHVmNvUDBzZTRia2ZhWmZqQVFvX0YzeHBHa21Kb3N5dVJHUHJfTmFTLU1kU2FjdkJkR21EdnQ3UTBWSFRGQXppTjZRRFpaUk1US0QtSmxPS2doNkc2Q0g?oc=5#:~:text=%E7%B4%99%E5%B8%B3%E7%A5%A8%E3%82%84PDF%E3%81%AE%E4%BB%95%E5%88%86%E3%81%91%E3%83%BB%E6%A4%9C%E7%B4%A2%E3%82%92%E8%87%AA%E5%8B%95%E5%8C%96%EF%BC%81%E7%94%9F%E6%88%90AI%E6%90%AD%E8%BC%89%E3%80%8CWAN-RECORD%20Plus%E3%80%8D%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6%E3%81%BF%E3%81%9F",
+          "badge": "",
+          "primary": false
+        }
+      ]
+    }
+  ]
+}
